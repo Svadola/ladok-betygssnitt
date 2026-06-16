@@ -1,0 +1,10 @@
+{
+  "_kommentar": "Kopiera till config.json och fyll i. Använd ANTINGEN token ELLER cookie.",
+  "url": "https://www.student.ladok.se/student/proxy/resultat/.../student/<DITT-UID>",
+  "token": "<klistra in Bearer-token härifrån DevTools om Ladok använder en sådan>",
+  "cookie": "<eller klistra in hela cookie-headern: namn1=värde1; namn2=värde2>",
+  "headers": {
+    "_kommentar": "Valfria extra headers om anropet kräver det, t.ex. en CSRF-token.",
+    "accept": "application/json"
+  }
+}

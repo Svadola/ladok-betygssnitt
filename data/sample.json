@@ -1,0 +1,49 @@
+{
+  "Resultat": [
+    {
+      "Utbildningsinformation": {
+        "Utbildningskod": "1DV701",
+        "Benamning": { "sv": "Webbteknik", "en": "Web Technology" },
+        "Omfattningsvarde": 7.5
+      },
+      "Betygsgradsobjekt": { "Kod": "A", "Benamning": { "sv": "A" } },
+      "Examinationsdatum": "2024-01-15"
+    },
+    {
+      "Utbildningsinformation": {
+        "Utbildningskod": "1DV610",
+        "Benamning": { "sv": "Mjukvarukvalitet" },
+        "Omfattningsvarde": 7.5
+      },
+      "Betygsgradsobjekt": { "Kod": "C" },
+      "Examinationsdatum": "2024-03-20"
+    },
+    {
+      "Utbildningsinformation": {
+        "Utbildningskod": "1MA101",
+        "Benamning": { "sv": "Diskret matematik" },
+        "Omfattningsvarde": 15
+      },
+      "Betygsgradsobjekt": { "Kod": "B" },
+      "Examinationsdatum": "2023-06-01"
+    },
+    {
+      "Utbildningsinformation": {
+        "Utbildningskod": "1DT301",
+        "Benamning": { "sv": "Projektkurs" },
+        "Omfattningsvarde": 7.5
+      },
+      "Betygsgradsobjekt": { "Kod": "G" },
+      "Examinationsdatum": "2023-12-10"
+    },
+    {
+      "Utbildningsinformation": {
+        "Utbildningskod": "1DV507",
+        "Benamning": { "sv": "Programmering och datastrukturer" },
+        "Omfattningsvarde": 9
+      },
+      "Betygsgradsobjekt": { "Kod": "F" },
+      "Examinationsdatum": "2023-08-25"
+    }
+  ]
+}

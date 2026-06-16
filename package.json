@@ -1,0 +1,22 @@
+{
+  "name": "ladok-betygssnitt",
+  "version": "0.1.0",
+  "description": "Hämtar dina kursresultat från Ladok och räknar ut betygssnitt (A–F, poängviktat).",
+  "type": "module",
+  "bin": {
+    "betygssnitt": "bin/snitt.js"
+  },
+  "scripts": {
+    "capture": "node bin/capture.js",
+    "betyg": "node bin/betyg.js",
+    "fetch": "node bin/fetch-ladok.js",
+    "snitt": "node bin/snitt.js",
+    "inspect": "node bin/inspect.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.61.0"
+  }
+}
